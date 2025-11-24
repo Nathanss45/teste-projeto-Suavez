@@ -1,0 +1,7 @@
+{
+  "name": "SuaVez! - Gestão de Filas",
+  "description": "Uma aplicação web para gerenciar e adiantar filas de atendimento em clínicas e hospitais, com telas de login e cadastro para administradores.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
